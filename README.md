@@ -1,6 +1,6 @@
 > "If you know the enemy and know yourself, you need not fear the result of a hundred battles." — Sun Tzu, *The Art of War*
 
-# 竞对人才情报 · Competitor Hiring Intel
+<h1 align="center">竞对人才情报 · Competitor Hiring Intel</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/type-agent%20skill-2F6BFF" alt="Agent Skill">
@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/catalog-24%E8%A1%8C%E4%B8%9A%20240%2B-8fb0ff" alt="240+ company catalog">
 </p>
 
-用 AI 定期从**竞争对手的公开招聘官网**抓取在招岗位，通过跨期快照对比识别「上新岗位」，反推竞对近期的人才招聘趋势与策略；再叠加一个独立的「互联网最新人才情报新闻」模块，最终沉淀进一个结构统一的**飞书多维表格仪表盘**（顶部文字洞察 + 岗位增量趋势图表 + 独立新闻区块）。
+<p align="center">用 AI 定期从<strong>竞争对手的公开招聘官网</strong>抓取在招岗位，通过跨期快照对比识别「上新岗位」，反推竞对近期的人才招聘趋势与策略；再叠加一个独立的「互联网最新人才情报新闻」模块，最终沉淀进一个结构统一的<strong>飞书多维表格仪表盘</strong>。</p>
 
 <p align="center">
   <img src="assets/boards/dashboard-example.svg" alt="竞对人才情报仪表盘示例：顶部近期洞察，下方职能/城市分布、技能 Top、新闻分类与信号标签占比" width="900" />
