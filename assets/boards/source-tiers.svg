@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <text x="60" y="72" fill="#111" font-size="30" font-weight="700">抓不到，是常态，不是故障</text>
+  <text x="60" y="108" fill="#666" font-size="16">按来源难度分层处理；反爬站走一次性发现，发现不了就如实标注，绝不伪造令牌绕风控。</text>
+
+  <!-- tier 1: easy -->
+  <rect x="60" y="150" width="335" height="360" rx="12" fill="#f5f8ff" stroke="#2F6BFF"/>
+  <text x="84" y="188" fill="#2F6BFF" font-size="17" font-weight="700">直连即抓</text>
+  <text x="84" y="212" fill="#888" font-size="12.5">稳定公开接口</text>
+  <g font-size="13.5" fill="#111">
+    <text x="84" y="250">· 国际 ATS</text><text x="104" y="272" font-size="12" fill="#666">Greenhouse / Lever / Ashby / SmartRecruiters</text>
+    <text x="84" y="306">· 大厂自建（已内置）</text><text x="104" y="328" font-size="12" fill="#666">腾讯 / 京东 / 美团 / 网易 / 携程 / 字节</text>
+    <text x="84" y="362">· 自建站有结构化数据</text><text x="104" y="384" font-size="12" fill="#666">JSON-LD JobPosting</text>
+  </g>
+  <text x="84" y="470" fill="#2F6BFF" font-size="13" font-weight="600">→ 一份 config，脚本直接抓</text>
+
+  <!-- tier 2: discover -->
+  <rect x="433" y="150" width="335" height="360" rx="12" fill="#f5f8ff" stroke="#8fb0ff"/>
+  <text x="457" y="188" fill="#2F6BFF" font-size="17" font-weight="700">一次性发现</text>
+  <text x="457" y="212" fill="#888" font-size="12.5">SPA / 租户站 / 前端接口</text>
+  <g font-size="13.5" fill="#111">
+    <text x="457" y="250">· 国内 ATS 租户站</text><text x="477" y="272" font-size="12" fill="#666">Moka / 北森 / 飞书招聘</text>
+    <text x="457" y="306">· 反爬 SPA</text><text x="477" y="328" font-size="12" fill="#666">B 站 (ajSessionId) / 快手</text>
+    <text x="457" y="362">· 浏览器抓包一次</text><text x="477" y="384" font-size="12" fill="#666">拿到 XHR → 落 generic_json</text>
+  </g>
+  <text x="457" y="470" fill="#2F6BFF" font-size="13" font-weight="600">→ 发现一次，之后复用</text>
+
+  <!-- tier 3: handoff -->
+  <rect x="806" y="150" width="334" height="360" rx="12" fill="#f5f8ff" stroke="#c5d5ff"/>
+  <text x="830" y="188" fill="#2F6BFF" font-size="17" font-weight="700">人工接力 / 待发现</text>
+  <text x="830" y="212" fill="#888" font-size="12.5">强登录 / 强风控</text>
+  <g font-size="13.5" fill="#111">
+    <text x="830" y="250">· 强登录平台</text><text x="850" y="272" font-size="12" fill="#666">Boss / 猎聘 / 拉勾</text>
+    <text x="830" y="306">· 抓不到就标注</text><text x="850" y="328" font-size="12" fill="#666">「待发现」+ 保留新闻线</text>
+    <text x="830" y="362">· 用户粘贴原始 JSON</text><text x="850" y="384" font-size="12" fill="#666">--stdin-json 只做归一化</text>
+  </g>
+  <text x="830" y="470" fill="#888" font-size="13" font-weight="600">→ 不绕登录、不绕风控</text>
+
+  <text x="60" y="575" fill="#111" font-size="15" font-weight="600">首次搭建链路较慢，config 固化后定期复跑会快很多。</text>
+  <text x="60" y="606" fill="#888" font-size="12.5">内置 SSRF 防护、去跟踪参数、按 job_id/URL 去重；只抓公开在招岗位与公开报道。</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <text x="60" y="72" fill="#111" font-size="30" font-weight="700">两条情报线，一个看板</text>
+  <text x="60" y="108" fill="#666" font-size="16">岗位增量看「在招什么」，新闻信号看「为什么这么招」，交叉印证得出可信判断。</text>
+
+  <!-- lane 1: jobs -->
+  <rect x="60" y="150" width="1080" height="150" rx="12" fill="#f5f8ff" stroke="#d5e0ff"/>
+  <text x="84" y="185" fill="#2F6BFF" font-size="16" font-weight="700">岗位线</text>
+  <g font-size="13.5" fill="#111">
+    <rect x="84"  y="205" width="150" height="64" rx="8" fill="#ffffff" stroke="#8fb0ff"/><text x="159" y="233" text-anchor="middle">抓公开在招岗位</text><text x="159" y="253" text-anchor="middle" font-size="11" fill="#888">13 种来源适配</text>
+    <rect x="284" y="205" width="150" height="64" rx="8" fill="#ffffff" stroke="#8fb0ff"/><text x="359" y="233" text-anchor="middle">跨期快照 diff</text><text x="359" y="253" text-anchor="middle" font-size="11" fill="#888">上新/下架/变更</text>
+    <rect x="484" y="205" width="150" height="64" rx="8" fill="#ffffff" stroke="#8fb0ff"/><text x="559" y="233" text-anchor="middle">聚合指标</text><text x="559" y="253" text-anchor="middle" font-size="11" fill="#888">职能/城市/技能</text>
+  </g>
+  <line x1="234" y1="237" x2="284" y2="237" stroke="#2F6BFF" stroke-width="2"/>
+  <line x1="434" y1="237" x2="484" y2="237" stroke="#2F6BFF" stroke-width="2"/>
+
+  <!-- lane 2: news -->
+  <rect x="60" y="320" width="1080" height="150" rx="12" fill="#f5f8ff" stroke="#d5e0ff"/>
+  <text x="84" y="355" fill="#2F6BFF" font-size="16" font-weight="700">新闻线（独立模块）</text>
+  <g font-size="13.5" fill="#111">
+    <rect x="84"  y="375" width="150" height="64" rx="8" fill="#ffffff" stroke="#8fb0ff"/><text x="159" y="403" text-anchor="middle">WebSearch 采集</text><text x="159" y="423" text-anchor="middle" font-size="11" fill="#888">近 3 个月报道</text>
+    <rect x="284" y="375" width="150" height="64" rx="8" fill="#ffffff" stroke="#8fb0ff"/><text x="359" y="403" text-anchor="middle">去重 · 分类</text><text x="359" y="423" text-anchor="middle" font-size="11" fill="#888">打信号标签</text>
+    <rect x="484" y="375" width="150" height="64" rx="8" fill="#ffffff" stroke="#8fb0ff"/><text x="559" y="403" text-anchor="middle">领先信号</text><text x="559" y="423" text-anchor="middle" font-size="11" fill="#888">融资/组织/扩招</text>
+  </g>
+  <line x1="234" y1="407" x2="284" y2="407" stroke="#2F6BFF" stroke-width="2"/>
+  <line x1="434" y1="407" x2="484" y2="407" stroke="#2F6BFF" stroke-width="2"/>
+
+  <!-- converge to dashboard -->
+  <line x1="634" y1="237" x2="720" y2="310" stroke="#2F6BFF" stroke-width="2.5"/>
+  <line x1="634" y1="407" x2="720" y2="335" stroke="#2F6BFF" stroke-width="2.5"/>
+  <rect x="720" y="240" width="360" height="165" rx="12" fill="#2F6BFF"/>
+  <text x="900" y="300" fill="#ffffff" font-size="20" font-weight="700" text-anchor="middle">飞书 Base 仪表盘</text>
+  <text x="900" y="332" fill="#cdd6ff" font-size="13.5" text-anchor="middle">顶部近期洞察（交叉印证）</text>
+  <text x="900" y="356" fill="#cdd6ff" font-size="13.5" text-anchor="middle">岗位增量图表 + 独立新闻区块</text>
+  <text x="900" y="380" fill="#cdd6ff" font-size="13.5" text-anchor="middle">4 表 · 定期复跑迭代</text>
+
+  <text x="60" y="540" fill="#111" font-size="15" font-weight="600">交叉印证举例</text>
+  <text x="60" y="568" fill="#444" font-size="13.5">岗位：算法/大模型/多模态岗位密集新增（增量）　＋　新闻：公开表态扩招 AI 视频团队（信号）　→　扩张方向一致，判断可信度高。</text>
+  <text x="60" y="596" fill="#888" font-size="12.5">若两条线背离（如岗位在收但新闻在扩），标注存疑，提示进一步核实。</text>
+</svg>

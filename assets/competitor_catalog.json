@@ -1,0 +1,1354 @@
+{
+ "comment": "竞对招聘官网候选目录。type=建议抓取方式；discover=需一次性用Browser发现前端接口后落generic_json。启用前先人工打开careers_url核验。仅抓公开在招岗位。",
+ "industries": [
+  {
+   "id": "ai-foundation-models",
+   "name": "AI 大模型 / AI 原生",
+   "companies": [
+    {
+     "name": "DeepSeek",
+     "careers_url": "https://www.deepseek.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "月之暗面 Moonshot AI",
+     "careers_url": "https://www.moonshot.cn/",
+     "type": "static_html"
+    },
+    {
+     "name": "智谱 AI",
+     "careers_url": "https://www.zhipuai.cn/",
+     "type": "static_html"
+    },
+    {
+     "name": "MiniMax",
+     "careers_url": "https://www.minimax.io/",
+     "type": "static_html"
+    },
+    {
+     "name": "百川智能",
+     "careers_url": "https://www.baichuan-ai.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "零一万物 01.AI",
+     "careers_url": "https://www.01.ai/",
+     "type": "static_html"
+    },
+    {
+     "name": "阶跃星辰 StepFun",
+     "careers_url": "https://www.stepfun.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "面壁智能 ModelBest",
+     "careers_url": "https://www.modelbest.cn/",
+     "type": "static_html"
+    },
+    {
+     "name": "硅基流动 SiliconFlow",
+     "careers_url": "https://www.siliconflow.cn/",
+     "type": "static_html"
+    },
+    {
+     "name": "商汤科技 SenseTime",
+     "careers_url": "https://www.sensetime.com/cn/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "第四范式 4Paradigm",
+     "careers_url": "https://www.4paradigm.com/careers",
+     "type": "static_html"
+    }
+   ]
+  },
+  {
+   "id": "internet-platforms",
+   "name": "互联网平台 / 综合科技",
+   "companies": [
+    {
+     "name": "字节跳动",
+     "careers_url": "https://jobs.bytedance.com/experienced/position?keywords=AI",
+     "type": "discover"
+    },
+    {
+     "name": "腾讯",
+     "careers_url": "https://careers.tencent.com/",
+     "type": "tencent"
+    },
+    {
+     "name": "阿里巴巴",
+     "careers_url": "https://talent.alibaba.com/",
+     "type": "discover"
+    },
+    {
+     "name": "百度",
+     "careers_url": "https://talent.baidu.com/",
+     "type": "discover"
+    },
+    {
+     "name": "京东",
+     "careers_url": "https://zhaopin.jd.com/",
+     "type": "jd"
+    },
+    {
+     "name": "美团",
+     "careers_url": "https://zhaopin.meituan.com/",
+     "type": "meituan"
+    },
+    {
+     "name": "快手",
+     "careers_url": "https://zhaopin.kuaishou.cn/",
+     "type": "static_html"
+    },
+    {
+     "name": "小米",
+     "careers_url": "https://hr.xiaomi.com/job/list",
+     "type": "discover"
+    },
+    {
+     "name": "网易",
+     "careers_url": "https://hr.163.com/",
+     "type": "netease"
+    },
+    {
+     "name": "360",
+     "careers_url": "https://hr.360.cn/",
+     "type": "static_html"
+    }
+   ]
+  },
+  {
+   "id": "ecommerce-local-life",
+   "name": "电商 / 本地生活 / 交易平台",
+   "companies": [
+    {
+     "name": "拼多多",
+     "careers_url": "https://careers.pinduoduo.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "淘宝天猫",
+     "careers_url": "https://talent.alibaba.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "京东零售",
+     "careers_url": "https://zhaopin.jd.com/",
+     "type": "jd"
+    },
+    {
+     "name": "美团",
+     "careers_url": "https://zhaopin.meituan.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "饿了么",
+     "careers_url": "https://talent.alibaba.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "得物",
+     "careers_url": "https://hr.dewu.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "小红书电商",
+     "careers_url": "https://job.xiaohongshu.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "唯品会",
+     "careers_url": "https://campus.vip.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "携程",
+     "careers_url": "https://careers.ctrip.com/",
+     "type": "ctrip"
+    },
+    {
+     "name": "同程旅行",
+     "careers_url": "https://job.ly.com/",
+     "type": "static_html"
+    }
+   ]
+  },
+  {
+   "id": "enterprise-saas",
+   "name": "企业服务 / SaaS / 协同办公",
+   "companies": [
+    {
+     "name": "飞书",
+     "careers_url": "https://jobs.bytedance.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "钉钉",
+     "careers_url": "https://talent.alibaba.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "企业微信",
+     "careers_url": "https://careers.tencent.com/",
+     "type": "tencent"
+    },
+    {
+     "name": "金山办公 WPS",
+     "careers_url": "https://campus.wps.cn/",
+     "type": "static_html"
+    },
+    {
+     "name": "用友",
+     "careers_url": "https://www.yonyou.com/join/",
+     "type": "static_html"
+    },
+    {
+     "name": "金蝶",
+     "careers_url": "https://www.kingdee.com/join/",
+     "type": "static_html"
+    },
+    {
+     "name": "北森",
+     "careers_url": "https://www.beisen.com/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "纷享销客",
+     "careers_url": "https://www.fxiaoke.com/joinus/",
+     "type": "static_html"
+    },
+    {
+     "name": "销售易",
+     "careers_url": "https://www.xiaoshouyi.com/about/join",
+     "type": "static_html"
+    },
+    {
+     "name": "明道云",
+     "careers_url": "https://www.mingdao.com/joinus",
+     "type": "static_html"
+    }
+   ]
+  },
+  {
+   "id": "cloud-infra-devtools",
+   "name": "云计算 / 基础设施 / 开发者工具",
+   "companies": [
+    {
+     "name": "阿里云",
+     "careers_url": "https://talent.alibaba.com/",
+     "type": "discover"
+    },
+    {
+     "name": "腾讯云",
+     "careers_url": "https://careers.tencent.com/",
+     "type": "tencent"
+    },
+    {
+     "name": "华为云",
+     "careers_url": "https://career.huawei.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "火山引擎",
+     "careers_url": "https://jobs.bytedance.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "百度智能云",
+     "careers_url": "https://talent.baidu.com/",
+     "type": "discover"
+    },
+    {
+     "name": "京东云",
+     "careers_url": "https://zhaopin.jd.com/",
+     "type": "jd"
+    },
+    {
+     "name": "金山云",
+     "careers_url": "https://www.ksyun.com/career",
+     "type": "static_html"
+    },
+    {
+     "name": "UCloud",
+     "careers_url": "https://www.ucloud.cn/site/about/join",
+     "type": "static_html"
+    },
+    {
+     "name": "青云 QingCloud",
+     "careers_url": "https://www.qingcloud.com/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "七牛云",
+     "careers_url": "https://www.qiniu.com/about/jobs",
+     "type": "static_html"
+    }
+   ]
+  },
+  {
+   "id": "semiconductor-chips",
+   "name": "半导体 / 芯片 / 算力",
+   "companies": [
+    {
+     "name": "华为海思",
+     "careers_url": "https://career.huawei.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "中芯国际 SMIC",
+     "careers_url": "https://www.smics.com/cn/site/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "长江存储 YMTC",
+     "careers_url": "https://www.ymtc.com/cn/join-us",
+     "type": "static_html"
+    },
+    {
+     "name": "长鑫存储 CXMT",
+     "careers_url": "https://www.cxmt.com/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "寒武纪",
+     "careers_url": "https://www.cambricon.com/index.php?m=content&c=index&a=lists&catid=43",
+     "type": "static_html"
+    },
+    {
+     "name": "地平线 Horizon Robotics",
+     "careers_url": "https://www.horizon.cc/joinus",
+     "type": "static_html"
+    },
+    {
+     "name": "黑芝麻智能",
+     "careers_url": "https://www.blacksesame.com.cn/cn/joinus.html",
+     "type": "static_html"
+    },
+    {
+     "name": "燧原科技",
+     "careers_url": "https://www.enflame-tech.com/join",
+     "type": "static_html"
+    },
+    {
+     "name": "壁仞科技",
+     "careers_url": "https://www.birentech.com/join",
+     "type": "static_html"
+    },
+    {
+     "name": "沐曦集成电路",
+     "careers_url": "https://www.metax-tech.com/career",
+     "type": "static_html"
+    }
+   ]
+  },
+  {
+   "id": "ev-smart-mobility",
+   "name": "新能源汽车 / 智能出行",
+   "companies": [
+    {
+     "name": "比亚迪",
+     "careers_url": "https://job.byd.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "蔚来 NIO",
+     "careers_url": "https://www.nio.cn/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "理想汽车",
+     "careers_url": "https://www.lixiang.com/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "小鹏汽车",
+     "careers_url": "https://www.xiaopeng.com/careers.html",
+     "type": "static_html"
+    },
+    {
+     "name": "零跑汽车",
+     "careers_url": "https://www.leapmotor.com/career",
+     "type": "static_html"
+    },
+    {
+     "name": "极氪 ZEEKR",
+     "careers_url": "https://hr.geely.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "小米汽车",
+     "careers_url": "https://hr.xiaomi.com/job/list",
+     "type": "discover"
+    },
+    {
+     "name": "华为智能汽车解决方案",
+     "careers_url": "https://career.huawei.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "广汽埃安",
+     "careers_url": "https://www.aion.com.cn/career",
+     "type": "static_html"
+    },
+    {
+     "name": "宁德时代 CATL",
+     "careers_url": "https://www.catl.com/careers/",
+     "type": "static_html"
+    }
+   ]
+  },
+  {
+   "id": "autonomous-driving",
+   "name": "自动驾驶 / 车联网 / 智驾",
+   "companies": [
+    {
+     "name": "Momenta",
+     "careers_url": "https://www.momenta.cn/join",
+     "type": "static_html"
+    },
+    {
+     "name": "小马智行 Pony.ai",
+     "careers_url": "https://www.pony.ai/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "文远知行 WeRide",
+     "careers_url": "https://www.weride.ai/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "元戎启行 DeepRoute.ai",
+     "careers_url": "https://www.deeproute.ai/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "轻舟智航 QCraft",
+     "careers_url": "https://www.qcraft.ai/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "AutoX",
+     "careers_url": "https://www.autox.ai/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "毫末智行",
+     "careers_url": "https://www.haomo.ai/join",
+     "type": "static_html"
+    },
+    {
+     "name": "纵目科技",
+     "careers_url": "https://www.zongmutech.com/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "禾多科技",
+     "careers_url": "https://www.holomatic.com/join",
+     "type": "static_html"
+    },
+    {
+     "name": "驭势科技 UISEE",
+     "careers_url": "https://www.uisee.com/join",
+     "type": "static_html"
+    }
+   ]
+  },
+  {
+   "id": "robotics-hardware",
+   "name": "机器人 / 智能硬件 / 无人设备",
+   "companies": [
+    {
+     "name": "大疆 DJI",
+     "careers_url": "https://we.dji.com/zh-CN/jobs",
+     "type": "static_html"
+    },
+    {
+     "name": "宇树科技 Unitree",
+     "careers_url": "https://www.unitree.com/cn/career/",
+     "type": "static_html"
+    },
+    {
+     "name": "优必选 UBTECH",
+     "careers_url": "https://www.ubtrobot.com/cn/joinus",
+     "type": "static_html"
+    },
+    {
+     "name": "傅利叶智能 Fourier",
+     "careers_url": "https://www.fftai.com/cn/join-us",
+     "type": "static_html"
+    },
+    {
+     "name": "云鲸智能",
+     "careers_url": "https://www.narwal.com/cn/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "石头科技",
+     "careers_url": "https://www.roborock.com/pages/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "科沃斯",
+     "careers_url": "https://www.ecovacs.cn/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "极飞科技 XAG",
+     "careers_url": "https://www.xa.com/cn/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "追觅科技",
+     "careers_url": "https://www.dreame.tech/cn/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "海康机器人",
+     "careers_url": "https://www.hikrobotics.com/cn/career",
+     "type": "static_html"
+    }
+   ]
+  },
+  {
+   "id": "fintech-digital-finance",
+   "name": "金融科技 / 数字金融",
+   "companies": [
+    {
+     "name": "蚂蚁集团",
+     "careers_url": "https://talent.antgroup.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "京东科技",
+     "careers_url": "https://zhaopin.jd.com/",
+     "type": "jd"
+    },
+    {
+     "name": "度小满",
+     "careers_url": "https://www.duxiaoman.com/join",
+     "type": "static_html"
+    },
+    {
+     "name": "平安科技",
+     "careers_url": "https://talent.pingan.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "微众银行",
+     "careers_url": "https://www.webank.com/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "众安保险",
+     "careers_url": "https://www.zhongan.com/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "富途",
+     "careers_url": "https://www.futunn.com/about/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "老虎证券",
+     "careers_url": "https://www.itiger.com/about/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "陆金所控股",
+     "careers_url": "https://www.lufaxholding.com/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "招银网络科技",
+     "careers_url": "https://cmbnt.cmbchina.com/",
+     "type": "static_html"
+    }
+   ]
+  },
+  {
+   "id": "banking-brokerage-insurance",
+   "name": "银行 / 券商 / 保险数字化",
+   "companies": [
+    {
+     "name": "招商银行",
+     "careers_url": "https://career.cmbchina.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "中国平安",
+     "careers_url": "https://talent.pingan.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "中国人寿",
+     "careers_url": "https://www.chinalife.com.cn/chinalife/zhaopin/",
+     "type": "static_html"
+    },
+    {
+     "name": "中信证券",
+     "careers_url": "https://www.citics.com/newsite/careers/",
+     "type": "static_html"
+    },
+    {
+     "name": "华泰证券",
+     "careers_url": "https://job.htsc.com.cn/",
+     "type": "static_html"
+    },
+    {
+     "name": "东方财富",
+     "careers_url": "https://www.eastmoney.com/career/",
+     "type": "static_html"
+    },
+    {
+     "name": "同花顺",
+     "careers_url": "https://www.10jqka.com.cn/career/",
+     "type": "static_html"
+    },
+    {
+     "name": "广发证券",
+     "careers_url": "https://www.gf.com.cn/about/career",
+     "type": "static_html"
+    },
+    {
+     "name": "国泰君安",
+     "careers_url": "https://www.gtja.com/content/default/careers.html",
+     "type": "static_html"
+    },
+    {
+     "name": "兴业银行",
+     "careers_url": "https://job.cib.com.cn/",
+     "type": "static_html"
+    }
+   ]
+  },
+  {
+   "id": "digital-healthcare",
+   "name": "医疗健康 / 互联网医疗",
+   "companies": [
+    {
+     "name": "京东健康",
+     "careers_url": "https://zhaopin.jd.com/",
+     "type": "jd"
+    },
+    {
+     "name": "阿里健康",
+     "careers_url": "https://talent.alibaba.com/",
+     "type": "discover"
+    },
+    {
+     "name": "微医",
+     "careers_url": "https://www.guahao.com/about/join",
+     "type": "static_html"
+    },
+    {
+     "name": "平安健康",
+     "careers_url": "https://talent.pingan.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "丁香园",
+     "careers_url": "https://www.dxy.cn/pages/jobs",
+     "type": "static_html"
+    },
+    {
+     "name": "好大夫在线",
+     "careers_url": "https://www.haodf.com/info/aboutus.php",
+     "type": "static_html"
+    },
+    {
+     "name": "医联",
+     "careers_url": "https://www.medlinker.com/join",
+     "type": "static_html"
+    },
+    {
+     "name": "春雨医生",
+     "careers_url": "https://www.chunyuyisheng.com/about/jobs",
+     "type": "static_html"
+    },
+    {
+     "name": "妙手医生",
+     "careers_url": "https://www.miaoshou.com/about/join",
+     "type": "static_html"
+    },
+    {
+     "name": "圆心科技",
+     "careers_url": "https://www.yuanxin-inc.com/join",
+     "type": "static_html"
+    }
+   ]
+  },
+  {
+   "id": "biopharma-cro",
+   "name": "生物医药 / CRO / 创新药",
+   "companies": [
+    {
+     "name": "药明康德",
+     "careers_url": "https://careers.wuxiapptec.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "药明生物",
+     "careers_url": "https://www.wuxibiologics.com/careers/",
+     "type": "static_html"
+    },
+    {
+     "name": "百济神州",
+     "careers_url": "https://www.beigene.com/careers/",
+     "type": "static_html"
+    },
+    {
+     "name": "恒瑞医药",
+     "careers_url": "https://www.hengrui.com/join",
+     "type": "static_html"
+    },
+    {
+     "name": "信达生物",
+     "careers_url": "https://www.innoventbio.com/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "君实生物",
+     "careers_url": "https://www.junshipharma.com/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "复星医药",
+     "careers_url": "https://www.fosunpharma.com/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "康龙化成",
+     "careers_url": "https://www.pharmaron.com/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "泰格医药",
+     "careers_url": "https://www.tigermedgrp.com/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "贝达药业",
+     "careers_url": "https://www.bettapharma.com/careers",
+     "type": "static_html"
+    }
+   ]
+  },
+  {
+   "id": "industrial-internet",
+   "name": "工业互联网 / 智能制造",
+   "companies": [
+    {
+     "name": "树根互联",
+     "careers_url": "https://www.rootcloud.com/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "卡奥斯 COSMOPlat",
+     "careers_url": "https://www.cosmoplat.com/join",
+     "type": "static_html"
+    },
+    {
+     "name": "徐工汉云",
+     "careers_url": "https://www.xcmg-cloud.com/join",
+     "type": "static_html"
+    },
+    {
+     "name": "航天云网",
+     "careers_url": "https://www.casicloud.com/recruit",
+     "type": "static_html"
+    },
+    {
+     "name": "格创东智",
+     "careers_url": "https://www.getech.cn/join",
+     "type": "static_html"
+    },
+    {
+     "name": "美云智数",
+     "careers_url": "https://www.midea.com/cn/about_midea/join_us",
+     "type": "static_html"
+    },
+    {
+     "name": "寄云科技",
+     "careers_url": "https://www.neucloud.cn/join",
+     "type": "static_html"
+    },
+    {
+     "name": "蘑菇物联",
+     "careers_url": "https://www.mogulinker.com/join",
+     "type": "static_html"
+    },
+    {
+     "name": "黑湖科技",
+     "careers_url": "https://www.blacklake.cn/join",
+     "type": "static_html"
+    },
+    {
+     "name": "震坤行",
+     "careers_url": "https://www.zkh.com/careers",
+     "type": "static_html"
+    }
+   ]
+  },
+  {
+   "id": "real-estate-home",
+   "name": "房产 / 家居 / 空间服务",
+   "companies": [
+    {
+     "name": "贝壳找房",
+     "careers_url": "https://join.ke.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "链家",
+     "careers_url": "https://join.lianjia.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "自如",
+     "careers_url": "https://www.ziroom.com/zhaopin/",
+     "type": "static_html"
+    },
+    {
+     "name": "万科",
+     "careers_url": "https://www.vanke.com/join",
+     "type": "static_html"
+    },
+    {
+     "name": "龙湖集团",
+     "careers_url": "https://www.longfor.com/career",
+     "type": "static_html"
+    },
+    {
+     "name": "绿城中国",
+     "careers_url": "https://www.chinagreentown.com/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "碧桂园服务",
+     "careers_url": "https://www.bgyfw.com/join",
+     "type": "static_html"
+    },
+    {
+     "name": "居然之家",
+     "careers_url": "https://www.juran.com.cn/join",
+     "type": "static_html"
+    },
+    {
+     "name": "红星美凯龙",
+     "careers_url": "https://www.chinaredstar.com/join",
+     "type": "static_html"
+    },
+    {
+     "name": "土巴兔",
+     "careers_url": "https://www.to8to.com/about/jobs.php",
+     "type": "static_html"
+    }
+   ]
+  },
+  {
+   "id": "education-tech",
+   "name": "教育科技 / 职业教育",
+   "companies": [
+    {
+     "name": "学而思",
+     "careers_url": "https://job.100tal.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "新东方",
+     "careers_url": "https://zhaopin.xdf.cn/",
+     "type": "static_html"
+    },
+    {
+     "name": "猿辅导",
+     "careers_url": "https://hr.yuanfudao.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "作业帮",
+     "careers_url": "https://hr.zybang.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "高途",
+     "careers_url": "https://www.gaotu.cn/join",
+     "type": "static_html"
+    },
+    {
+     "name": "网易有道",
+     "careers_url": "https://hr.163.com/",
+     "type": "netease"
+    },
+    {
+     "name": "火花思维",
+     "careers_url": "https://www.huohua.cn/join",
+     "type": "static_html"
+    },
+    {
+     "name": "编程猫",
+     "careers_url": "https://www.codemao.cn/about/join",
+     "type": "static_html"
+    },
+    {
+     "name": "核桃编程",
+     "careers_url": "https://www.hetao101.com/join",
+     "type": "static_html"
+    },
+    {
+     "name": "粉笔",
+     "careers_url": "https://www.fenbi.com/page/zhaopin",
+     "type": "static_html"
+    }
+   ]
+  },
+  {
+   "id": "games-entertainment",
+   "name": "游戏 / 互动娱乐",
+   "companies": [
+    {
+     "name": "腾讯游戏",
+     "careers_url": "https://careers.tencent.com/",
+     "type": "tencent"
+    },
+    {
+     "name": "网易游戏",
+     "careers_url": "https://game.campus.163.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "米哈游",
+     "careers_url": "https://jobs.mihoyo.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "莉莉丝游戏",
+     "careers_url": "https://www.lilith.com/cn/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "叠纸游戏",
+     "careers_url": "https://www.papegames.cn/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "完美世界",
+     "careers_url": "https://www.wanmei.com/jobs/",
+     "type": "static_html"
+    },
+    {
+     "name": "巨人网络",
+     "careers_url": "https://www.ga-me.com/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "三七互娱",
+     "careers_url": "https://www.37wan.net/join",
+     "type": "static_html"
+    },
+    {
+     "name": "心动网络",
+     "careers_url": "https://www.xd.com/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "鹰角网络",
+     "careers_url": "https://www.hypergryph.com/join",
+     "type": "static_html"
+    }
+   ]
+  },
+  {
+   "id": "content-social-community",
+   "name": "内容社区 / 社交 / 媒体",
+   "companies": [
+    {
+     "name": "小红书",
+     "careers_url": "https://job.xiaohongshu.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "哔哩哔哩 Bilibili",
+     "careers_url": "https://jobs.bilibili.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "知乎",
+     "careers_url": "https://www.zhihu.com/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "豆瓣",
+     "careers_url": "https://www.douban.com/about/jobs",
+     "type": "static_html"
+    },
+    {
+     "name": "微博",
+     "careers_url": "https://career.sina.com.cn/",
+     "type": "static_html"
+    },
+    {
+     "name": "快手",
+     "careers_url": "https://zhaopin.kuaishou.cn/",
+     "type": "static_html"
+    },
+    {
+     "name": "抖音",
+     "careers_url": "https://jobs.bytedance.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "即刻",
+     "careers_url": "https://web.okjike.com/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "Soul",
+     "careers_url": "https://www.soulapp.cn/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "陌陌 / Hello Group",
+     "careers_url": "https://www.hellogroup.com/careers",
+     "type": "static_html"
+    }
+   ]
+  },
+  {
+   "id": "logistics-supply-chain",
+   "name": "物流 / 供应链 / 即时配送",
+   "companies": [
+    {
+     "name": "顺丰",
+     "careers_url": "https://hr.sf-express.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "京东物流",
+     "careers_url": "https://zhaopin.jd.com/",
+     "type": "jd"
+    },
+    {
+     "name": "菜鸟",
+     "careers_url": "https://talent.alibaba.com/",
+     "type": "discover"
+    },
+    {
+     "name": "满帮",
+     "careers_url": "https://www.fulltruckalliance.com/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "货拉拉",
+     "careers_url": "https://www.huolala.cn/join",
+     "type": "static_html"
+    },
+    {
+     "name": "中通快递",
+     "careers_url": "https://www.zto.com/about/join",
+     "type": "static_html"
+    },
+    {
+     "name": "圆通速递",
+     "careers_url": "https://www.yto.net.cn/join",
+     "type": "static_html"
+    },
+    {
+     "name": "韵达",
+     "careers_url": "https://www.yundaex.com/join",
+     "type": "static_html"
+    },
+    {
+     "name": "申通快递",
+     "careers_url": "https://www.sto.cn/join",
+     "type": "static_html"
+    },
+    {
+     "name": "极兔速递",
+     "careers_url": "https://www.jtexpress.cn/careers",
+     "type": "static_html"
+    }
+   ]
+  },
+  {
+   "id": "cross-border-global",
+   "name": "跨境出海 / 全球化 / 消费品牌",
+   "companies": [
+    {
+     "name": "SHEIN",
+     "careers_url": "https://careers.shein.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "Temu",
+     "careers_url": "https://careers.pinduoduo.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "TikTok",
+     "careers_url": "https://careers.tiktok.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "安克创新 Anker",
+     "careers_url": "https://www.anker-in.com/cn/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "大疆 DJI",
+     "careers_url": "https://we.dji.com/zh-CN/jobs",
+     "type": "static_html"
+    },
+    {
+     "name": "影石 Insta360",
+     "careers_url": "https://www.insta360.com/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "泡泡玛特",
+     "careers_url": "https://www.popmart.com/cn/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "名创优品",
+     "careers_url": "https://www.miniso.com/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "传音控股",
+     "careers_url": "https://www.transsion.com/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "致欧科技",
+     "careers_url": "https://www.songmics.com/careers",
+     "type": "static_html"
+    }
+   ]
+  },
+  {
+   "id": "cybersecurity-data-security",
+   "name": "网络安全 / 数据安全 / 信创",
+   "companies": [
+    {
+     "name": "奇安信",
+     "careers_url": "https://www.qianxin.com/join",
+     "type": "static_html"
+    },
+    {
+     "name": "深信服",
+     "careers_url": "https://hr.sangfor.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "启明星辰",
+     "careers_url": "https://www.venustech.com.cn/join",
+     "type": "static_html"
+    },
+    {
+     "name": "绿盟科技",
+     "careers_url": "https://www.nsfocus.com.cn/join",
+     "type": "static_html"
+    },
+    {
+     "name": "安恒信息",
+     "careers_url": "https://www.dbappsecurity.com.cn/join",
+     "type": "static_html"
+    },
+    {
+     "name": "天融信",
+     "careers_url": "https://www.topsec.com.cn/join",
+     "type": "static_html"
+    },
+    {
+     "name": "亚信安全",
+     "careers_url": "https://www.asiainfo-sec.com/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "知道创宇",
+     "careers_url": "https://www.knownsec.com/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "山石网科",
+     "careers_url": "https://www.hillstonenet.com.cn/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "斗象科技",
+     "careers_url": "https://www.riskivy.com/careers",
+     "type": "static_html"
+    }
+   ]
+  },
+  {
+   "id": "energy-carbon-neutrality",
+   "name": "新能源 / 储能 / 碳中和",
+   "companies": [
+    {
+     "name": "宁德时代 CATL",
+     "careers_url": "https://www.catl.com/careers/",
+     "type": "static_html"
+    },
+    {
+     "name": "比亚迪",
+     "careers_url": "https://job.byd.com/",
+     "type": "static_html"
+    },
+    {
+     "name": "隆基绿能",
+     "careers_url": "https://www.longi.com/cn/careers/",
+     "type": "static_html"
+    },
+    {
+     "name": "阳光电源",
+     "careers_url": "https://www.sungrowpower.com/cn/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "远景科技集团",
+     "careers_url": "https://www.envision-group.com/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "天合光能",
+     "careers_url": "https://www.trinasolar.com/cn/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "晶科能源",
+     "careers_url": "https://www.jinkosolar.com/cn/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "晶澳科技",
+     "careers_url": "https://www.jasolar.com/cn/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "欣旺达",
+     "careers_url": "https://www.sunwoda.com/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "亿纬锂能",
+     "careers_url": "https://www.evebattery.com/careers",
+     "type": "static_html"
+    }
+   ]
+  },
+  {
+   "id": "consulting-hr-services",
+   "name": "咨询 / 人力资源服务 / 专业服务",
+   "companies": [
+    {
+     "name": "埃森哲中国",
+     "careers_url": "https://www.accenture.com/cn-zh/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "德勤中国",
+     "careers_url": "https://www2.deloitte.com/cn/zh/careers.html",
+     "type": "static_html"
+    },
+    {
+     "name": "普华永道中国",
+     "careers_url": "https://www.pwccn.com/zh/careers.html",
+     "type": "static_html"
+    },
+    {
+     "name": "安永中国",
+     "careers_url": "https://www.ey.com/zh_cn/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "毕马威中国",
+     "careers_url": "https://kpmg.com/cn/zh/",
+     "type": "static_html"
+    },
+    {
+     "name": "麦肯锡中国",
+     "careers_url": "https://www.mckinsey.com/cn/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "波士顿咨询 BCG",
+     "careers_url": "https://careers.bcg.com/locations/china",
+     "type": "static_html"
+    },
+    {
+     "name": "贝恩咨询",
+     "careers_url": "https://www.bain.com/careers/",
+     "type": "static_html"
+    },
+    {
+     "name": "科锐国际",
+     "careers_url": "https://www.careerintlinc.com/join",
+     "type": "static_html"
+    },
+    {
+     "name": "猎聘同道",
+     "careers_url": "https://www.tongdao.com/careers",
+     "type": "static_html"
+    }
+   ]
+  },
+  {
+   "id": "consumer-retail-food",
+   "name": "新消费 / 零售 / 餐饮品牌",
+   "companies": [
+    {
+     "name": "瑞幸咖啡",
+     "careers_url": "https://www.lkcoffee.com/join",
+     "type": "static_html"
+    },
+    {
+     "name": "蜜雪冰城",
+     "careers_url": "https://www.mxbc.com/join",
+     "type": "static_html"
+    },
+    {
+     "name": "喜茶",
+     "careers_url": "https://www.heytea.com/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "元气森林",
+     "careers_url": "https://www.yuanqisenlin.com/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "完美日记 / 逸仙电商",
+     "careers_url": "https://www.yatsenglobal.com/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "泡泡玛特",
+     "careers_url": "https://www.popmart.com/cn/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "名创优品",
+     "careers_url": "https://www.miniso.com/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "钟薛高",
+     "careers_url": "https://www.chicecream.com/join",
+     "type": "static_html"
+    },
+    {
+     "name": "花西子",
+     "careers_url": "https://www.florasis.com/pages/careers",
+     "type": "static_html"
+    },
+    {
+     "name": "三只松鼠",
+     "careers_url": "https://www.3songshu.com/join",
+     "type": "static_html"
+    }
+   ]
+  }
+ ]
+}
