@@ -3,6 +3,7 @@
 <h1 align="center">竞对人才情报 · Competitor Hiring Intel</h1>
 
 <p align="center">
+  <a href="https://github.com/TongyiDai/competitor-hiring-intel/actions/workflows/ci.yml"><img src="https://github.com/TongyiDai/competitor-hiring-intel/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <img src="https://img.shields.io/badge/type-agent%20skill-2F6BFF" alt="Agent Skill">
   <img src="https://img.shields.io/badge/license-MIT-3fb950" alt="License MIT">
   <img src="https://img.shields.io/badge/python-3.8%2B-blue" alt="Python 3.8+">
